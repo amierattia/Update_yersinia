@@ -19,3 +19,4 @@ sudo make install
 cd src
 sudo ./yersinia -G
 
+# Update_yersinia
